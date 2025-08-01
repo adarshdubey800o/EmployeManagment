@@ -1,0 +1,38 @@
+use FinalProject;
+
+create table tbl_opening(
+id int primary key identity(101,1),
+title varchar(100) not null,
+detail varchar(250),
+jobtype varchar(100),
+city varchar(100),
+minsalary int,
+maxsalary int,
+gender varchar(50),
+shift varchar(100),
+exp varchar(200),
+education varchar(200),
+vacancy int,
+lastdate date,
+startdate date,
+status bit
+)
+
+Create table tbl_application(
+id int primary key identity(1,1),
+jid int foreign key references tbl_opening(id),
+name varchar(200) not null,
+mobno bigint,
+emailid varchar(200) not null,
+qualification varchar(200),
+exp varchar(200),
+salary int,
+gender varchar(200),
+resume varchar(200),
+picture varchar(200),
+regdate datetime,
+status varchar(200),
+ishired bit,
+isrejected bit
+);
+ 

@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET Application\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\admin\\addopening.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\admin\\addopening.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\shared\\_generallayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_generallayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\loggin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\loggin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|d:\\.net application\\finalproject\\finalproject\\views\\home\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\admin\\salaryslip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\admin\\salaryslip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\admin\\emplist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\admin\\emplist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\admin\\leaveapplicatio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\admin\\leaveapplicatio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\admin\\applicationdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\admin\\applicationdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\application.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\application.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\opening.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\opening.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\employeeloggin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\employeeloggin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|D:\\.NET Application\\FinalProject\\finalproject\\views\\home\\team.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{334F2A9C-C317-415D-B4A1-C28FDBCA020A}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\team.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "applicationdetails.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\applicationdetails.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Admin\\applicationdetails.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\applicationdetails.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Admin\\applicationdetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:54:47.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "addopening.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\addopening.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Admin\\addopening.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\addopening.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Admin\\addopening.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHUAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:54:35.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:35:28.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA/wB4AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:34:21.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_GeneralLayout.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Shared\\_GeneralLayout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_GeneralLayout.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Shared\\_GeneralLayout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_GeneralLayout.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAIoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T07:44:26.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "loggin.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\loggin.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\loggin.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\loggin.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\loggin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:09:02.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wCQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:52:29.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "leaveapplicatio.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\leaveapplicatio.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Admin\\leaveapplicatio.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\leaveapplicatio.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Admin\\leaveapplicatio.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:54:59.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "emplist.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\emplist.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Admin\\emplist.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\emplist.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Admin\\emplist.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:55:07.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "profile.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\profile.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\profile.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\profile.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\profile.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T10:47:37.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "salaryslip.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\salaryslip.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Admin\\salaryslip.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\salaryslip.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Admin\\salaryslip.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:55:16.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwCUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:37:09.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "contact.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\contact.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\contact.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\contact.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\contact.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBwAAAD+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:05:00.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "about.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\about.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\about.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\about.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\about.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:04:46.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T07:52:52.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "application.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\application.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\application.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\application.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\application.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwCAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:12:24.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "employeeloggin.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\employeeloggin.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\employeeloggin.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\employeeloggin.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\employeeloggin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:09:13.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "apply.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\apply.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\apply.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\apply.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\apply.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:05:39.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "opening.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\opening.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\opening.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\opening.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\opening.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:05:25.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Services.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\Services.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\Services.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\Services.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\Services.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAHkAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T08:45:41.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "team.cshtml",
+              "DocumentMoniker": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\team.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\team.cshtml",
+              "ToolTip": "D:\\.NET Application\\FinalProject\\FinalProject\\Views\\Home\\team.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\team.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvygAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T08:05:11.56Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

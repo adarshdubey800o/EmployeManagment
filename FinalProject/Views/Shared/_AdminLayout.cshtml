@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+    <style>
+        .bg-mycolor {
+            background: aqua; 
+        }
+
+        .text-mycolor {
+            color: purple !important;
+        }
+        .dashdiv{
+            margin-top:40px;
+            margin-bottom:30px;
+        }
+        .dashic{
+            height:55px;
+            width:55px;
+            border-radius:8px;
+            border:1px solid black;
+            padding:5px;
+            line-height:45px;
+            font-size:28px;
+        }
+        #dashcol a{
+            text-decoration:none;
+
+        }
+        .dashcard:hover{
+            transform:scale(1.1);
+            color:aqua;
+            transition:2s;
+        }
+        .dashcard{
+            transition:2s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 bg-dark text-center text-light text-uppercase bg-mycolor">
+                <h4>Hello, Adarsh </h4>
+            </div>
+        </div>
+    </div>
+    <div>
+
+        @RenderBody()
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 bg-dark text-light text-center">
+                <span>Design and developed by Adarsh</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
